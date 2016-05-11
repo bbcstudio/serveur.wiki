@@ -12,3 +12,6 @@ Nos prix 0.10$/block + 50$
 Nous contactez  
 /mail send BBC4
 ***
+Vous voulez une annonce?  
+Contactez BBC4 
+marquer; /mail send BBC4 [wiki annonce]<lien drobox/mediafire de votre fichier .txt>
